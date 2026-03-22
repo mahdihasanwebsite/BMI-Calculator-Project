@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+body{
+    background-color: rgb(252, 236, 211);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-weight: 700;
+    margin: 0 0 15px;
+}
+
+.main{
+    background-image: linear-gradient(#ff0248 , #ff6d31 );
+    width: 90%;
+    padding: 35px 25px 25px;
+    margin: 25px auto 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ddd;
+}
+
+
+.main h1 {
+    color: white;
+    margin-bottom: 25px;
+    font-weight: 800;
+}
+
+.main form {
+    margin: 15px 0;
+
+}
+
+.main label {
+    color: #ddd;
+    font-size: 14px;
+    display: block;
+    font-weight: 600;
+    padding-top: 10px;
+}
+
+
+.main input {
+     background-image: linear-gradient(#5f5b5b , #000000 );
+     border: 0;
+     border-radius: 6px;
+     outline: 0;
+     width: 100%;
+     padding: 7px 8px;
+    color: white;
+    margin: 5px 0;
+}
+
+::placeholder {
+    color: white;
+}
+
+.main button {
+    background-color: rgb(255, 255, 255);
+    color: rgb(243, 2, 2);
+    font-size: 16px;
+    font-weight: 600;
+    box-shadow: 0 0 10px #696868;
+    border: 0;
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+     transition: all linear 0.4s;
+}
+
+.main button:hover {
+    background-color: #696868;
+    color: white;
+   
+}
+
+.result , .info {
+    background-color: #ddd;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.result{
+    display: none;
+}
+
+.result .score {
+   
+    font-size: 40px;
+   
+}
